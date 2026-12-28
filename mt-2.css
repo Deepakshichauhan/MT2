@@ -8,6 +8,7 @@ body {
   flex-direction: row;
   justify-content: center;
   align-items: center;
+  background-color: bisque;
 }
 .container {
   display: grid;
@@ -16,13 +17,14 @@ body {
   width: 1000px;
   height: 700px;
   gap: 20px;
+  justify-items: center;
   text-align: center;
   align-content: center;
 }
 .card {
-  border: 2px solid white;
+  background-color: white;
   border-radius: 10px;
-  box-shadow: 10px 10px 10px rgb(219, 211, 211);
+  box-shadow: 10px 10px 10px rgb(164, 158, 158);
   width: 300px;
   height: 300px;
   position: relative;
@@ -32,10 +34,15 @@ img {
   height: 100px;
 }
 .header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  align-items: center;
   text-align: center;
-  align-content: center;
+
   padding: 30px;
-  margin: 20px;
+  margin: 20px auto;
   width: 700px;
 }
 .maincon {
@@ -44,13 +51,41 @@ img {
   align-items: center;
 }
 button {
-  background-color: yellow;
+  background-color: orange;
+  color: white;
   position: absolute;
   bottom: 5px;
   right: 5px;
-  font-size: 20px;
+  font-size: 15px;
+  padding: 5px;
+  border-radius: 20px;
 }
 h1 {
   font-weight: 700;
-  font-size: 30px;
+  font-size: 40px;
+  margin: 10px;
+}
+.head {
+  display: flex;
+  justify-content: space-between;
+  padding-right: 10px;
+  padding-left: 10px;
+  margin-top: 20px;
+}
+.over {
+  background-color: beige;
+  border: 3px solid pink;
+  box-shadow: 10px 10px 10px rgb(206, 162, 169);
+  padding: 20px;
+  text-align: center;
+  align-content: center;
+  border-radius: 10px;
+  width: fit-content;
+  margin: 0 auto;
+}
+.this {
+  text-align: left;
+  padding-left: 10px;
+  margin-bottom: 20px;
+  margin-top: 4px;
 }
