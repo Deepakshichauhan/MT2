@@ -89,3 +89,11 @@ h1 {
   margin-bottom: 20px;
   margin-top: 4px;
 }
+.stars {
+  color: orange;
+  font-size: 22px;
+  position: absolute;
+  bottom: 8px;
+  left: 15px;
+  letter-spacing: 2px;
+}
